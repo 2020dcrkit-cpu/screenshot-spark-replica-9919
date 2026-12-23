@@ -10,33 +10,193 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AttendanceRouteImport } from './routes/attendance'
+import { Route as CompaniesRouteImport } from './routes/companies'
+import { Route as FollowUpsRouteImport } from './routes/follow-ups'
+import { Route as InterviewsRouteImport } from './routes/interviews'
+import { Route as OffersRouteImport } from './routes/offers'
+import { Route as ReportsRouteImport } from './routes/reports'
+import { Route as ResultsRouteImport } from './routes/results'
+import { Route as ResumeSharedRouteImport } from './routes/resume-shared'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as ShortlistingRouteImport } from './routes/shortlisting'
+import { Route as StudentsRouteImport } from './routes/students'
+import { Route as VacanciesRouteImport } from './routes/vacancies'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AttendanceRoute = AttendanceRouteImport.update({
+  id: '/attendance',
+  path: '/attendance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompaniesRoute = CompaniesRouteImport.update({
+  id: '/companies',
+  path: '/companies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FollowUpsRoute = FollowUpsRouteImport.update({
+  id: '/follow-ups',
+  path: '/follow-ups',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InterviewsRoute = InterviewsRouteImport.update({
+  id: '/interviews',
+  path: '/interviews',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OffersRoute = OffersRouteImport.update({
+  id: '/offers',
+  path: '/offers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReportsRoute = ReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResultsRoute = ResultsRouteImport.update({
+  id: '/results',
+  path: '/results',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResumeSharedRoute = ResumeSharedRouteImport.update({
+  id: '/resume-shared',
+  path: '/resume-shared',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShortlistingRoute = ShortlistingRouteImport.update({
+  id: '/shortlisting',
+  path: '/shortlisting',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StudentsRoute = StudentsRouteImport.update({
+  id: '/students',
+  path: '/students',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VacanciesRoute = VacanciesRouteImport.update({
+  id: '/vacancies',
+  path: '/vacancies',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/attendance': typeof AttendanceRoute
+  '/companies': typeof CompaniesRoute
+  '/follow-ups': typeof FollowUpsRoute
+  '/interviews': typeof InterviewsRoute
+  '/offers': typeof OffersRoute
+  '/reports': typeof ReportsRoute
+  '/results': typeof ResultsRoute
+  '/resume-shared': typeof ResumeSharedRoute
+  '/settings': typeof SettingsRoute
+  '/shortlisting': typeof ShortlistingRoute
+  '/students': typeof StudentsRoute
+  '/vacancies': typeof VacanciesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/attendance': typeof AttendanceRoute
+  '/companies': typeof CompaniesRoute
+  '/follow-ups': typeof FollowUpsRoute
+  '/interviews': typeof InterviewsRoute
+  '/offers': typeof OffersRoute
+  '/reports': typeof ReportsRoute
+  '/results': typeof ResultsRoute
+  '/resume-shared': typeof ResumeSharedRoute
+  '/settings': typeof SettingsRoute
+  '/shortlisting': typeof ShortlistingRoute
+  '/students': typeof StudentsRoute
+  '/vacancies': typeof VacanciesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/attendance': typeof AttendanceRoute
+  '/companies': typeof CompaniesRoute
+  '/follow-ups': typeof FollowUpsRoute
+  '/interviews': typeof InterviewsRoute
+  '/offers': typeof OffersRoute
+  '/reports': typeof ReportsRoute
+  '/results': typeof ResultsRoute
+  '/resume-shared': typeof ResumeSharedRoute
+  '/settings': typeof SettingsRoute
+  '/shortlisting': typeof ShortlistingRoute
+  '/students': typeof StudentsRoute
+  '/vacancies': typeof VacanciesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/attendance'
+    | '/companies'
+    | '/follow-ups'
+    | '/interviews'
+    | '/offers'
+    | '/reports'
+    | '/results'
+    | '/resume-shared'
+    | '/settings'
+    | '/shortlisting'
+    | '/students'
+    | '/vacancies'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/attendance'
+    | '/companies'
+    | '/follow-ups'
+    | '/interviews'
+    | '/offers'
+    | '/reports'
+    | '/results'
+    | '/resume-shared'
+    | '/settings'
+    | '/shortlisting'
+    | '/students'
+    | '/vacancies'
+  id:
+    | '__root__'
+    | '/'
+    | '/attendance'
+    | '/companies'
+    | '/follow-ups'
+    | '/interviews'
+    | '/offers'
+    | '/reports'
+    | '/results'
+    | '/resume-shared'
+    | '/settings'
+    | '/shortlisting'
+    | '/students'
+    | '/vacancies'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AttendanceRoute: typeof AttendanceRoute
+  CompaniesRoute: typeof CompaniesRoute
+  FollowUpsRoute: typeof FollowUpsRoute
+  InterviewsRoute: typeof InterviewsRoute
+  OffersRoute: typeof OffersRoute
+  ReportsRoute: typeof ReportsRoute
+  ResultsRoute: typeof ResultsRoute
+  ResumeSharedRoute: typeof ResumeSharedRoute
+  SettingsRoute: typeof SettingsRoute
+  ShortlistingRoute: typeof ShortlistingRoute
+  StudentsRoute: typeof StudentsRoute
+  VacanciesRoute: typeof VacanciesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +208,107 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/attendance': {
+      id: '/attendance'
+      path: '/attendance'
+      fullPath: '/attendance'
+      preLoaderRoute: typeof AttendanceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/companies': {
+      id: '/companies'
+      path: '/companies'
+      fullPath: '/companies'
+      preLoaderRoute: typeof CompaniesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/follow-ups': {
+      id: '/follow-ups'
+      path: '/follow-ups'
+      fullPath: '/follow-ups'
+      preLoaderRoute: typeof FollowUpsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interviews': {
+      id: '/interviews'
+      path: '/interviews'
+      fullPath: '/interviews'
+      preLoaderRoute: typeof InterviewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/offers': {
+      id: '/offers'
+      path: '/offers'
+      fullPath: '/offers'
+      preLoaderRoute: typeof OffersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reports': {
+      id: '/reports'
+      path: '/reports'
+      fullPath: '/reports'
+      preLoaderRoute: typeof ReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/results': {
+      id: '/results'
+      path: '/results'
+      fullPath: '/results'
+      preLoaderRoute: typeof ResultsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resume-shared': {
+      id: '/resume-shared'
+      path: '/resume-shared'
+      fullPath: '/resume-shared'
+      preLoaderRoute: typeof ResumeSharedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shortlisting': {
+      id: '/shortlisting'
+      path: '/shortlisting'
+      fullPath: '/shortlisting'
+      preLoaderRoute: typeof ShortlistingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/students': {
+      id: '/students'
+      path: '/students'
+      fullPath: '/students'
+      preLoaderRoute: typeof StudentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vacancies': {
+      id: '/vacancies'
+      path: '/vacancies'
+      fullPath: '/vacancies'
+      preLoaderRoute: typeof VacanciesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AttendanceRoute: AttendanceRoute,
+  CompaniesRoute: CompaniesRoute,
+  FollowUpsRoute: FollowUpsRoute,
+  InterviewsRoute: InterviewsRoute,
+  OffersRoute: OffersRoute,
+  ReportsRoute: ReportsRoute,
+  ResultsRoute: ResultsRoute,
+  ResumeSharedRoute: ResumeSharedRoute,
+  SettingsRoute: SettingsRoute,
+  ShortlistingRoute: ShortlistingRoute,
+  StudentsRoute: StudentsRoute,
+  VacanciesRoute: VacanciesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

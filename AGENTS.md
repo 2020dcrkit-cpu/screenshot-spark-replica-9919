@@ -45,3 +45,9 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## App data
+
+- All saved records are read and written through `src/lib/crm-store.ts` (browser storage for now); pages never touch storage directly. Why: moving to a database later changes one file.
+- Record types, sample data and business rules are pure functions in `src/lib/crm-data.ts`, tested in `src/test/`. Why: rules such as "never overwrite interview history" stay checkable.
+- List pages keep search text and filters in the page address via `src/lib/list-search.ts`.
